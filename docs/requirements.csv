@@ -1,0 +1,31 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language (KK/RU/EN) from the page header,high,1
+FR-02,FR,,Home section shows name role and short introduction,high,1
+FR-03,FR,,Education section shows KBTU major and previous school,high,1
+FR-04,FR,,Subjects section lists completed subjects with accurate descriptions,high,1
+FR-05,FR,,Interests section shows hobbies achievements and extracurricular activities,medium,1
+FR-06,FR,,Projects section describes this website project,medium,2
+FR-07,FR,,Plans section describes future study and career plans,medium,2
+FR-08,FR,,Contact section gives a contact method without exposing private data,high,2
+FR-09,FR,,Privacy statement section explains what is and is not published,high,2
+NFR-01,NFR,,Responsive: no horizontal scrolling at 375 px width,high,1
+NFR-02,NFR,,Usability: every section reachable from the top navigation in one click,medium,1
+NFR-03,NFR,,Accessibility: html lang matches language alt text on images keyboard focus visible readable contrast,high,2
+NFR-04,NFR,,Privacy: no phone address grades documents or private photos published,high,1
+NFR-05,NFR,,Security: HTTPS only no secrets in repository no external http assets,high,2
+NFR-06,NFR,,Performance: no external libraries; page loads fast on mobile,medium,2
+NFR-07,NFR,,Maintainability: all text in one i18n file separate from layout,medium,1
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian and html lang is ru",high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh,high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then all text is Kazakh and html lang is kk",high,1
+US-03,US,FR-01,As a visitor I want to read the site in English and keep my language after reload,high,1
+AC-03,AC,US-03,"Given the home page, When I select EN, Then all text is English and html lang is en",high,1
+AC-04,AC,US-03,"Given I selected a language, When I reload the page, Then the same language is shown",medium,1
+US-04,US,FR-03,As a visitor I want to see the author's education and subjects,high,1
+AC-05,AC,US-04,"Given the home page, When I scroll or use navigation, Then sections intro education subjects activities projects plans contact privacy are present",high,1
+US-05,US,NFR-01,As a visitor on a phone I want the site to fit my screen,high,1
+AC-06,AC,US-05,"Given a 375 px wide screen, When I open the site, Then there is no horizontal scrolling",high,1
+US-06,US,FR-09,As a visitor I want to trust the site and know what personal data is published,high,2
+AC-07,AC,US-06,"Given the privacy section, When I read it, Then it states no phone address grades or documents are published and the page contains none",high,2
+AC-08,AC,US-06,"Given the public URL, When I open every page and asset, Then all load over HTTPS with no broken links",high,2

@@ -1,0 +1,7 @@
+flowchart LR
+  Browser --> HTML["index.html"]
+  HTML --> CSS["style.css"]
+  HTML --> TXT["i18n.js (texts kk, ru, en)"]
+  HTML --> APP["app.js (language switch)"]
+  APP --> TXT
+  APP --> LS[("localStorage: lang")]
