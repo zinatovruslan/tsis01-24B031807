@@ -1,3 +1,0 @@
-PASS storage-blocked-still-switches
-PASS i18n-file-missing-no-error-english-fallback
-PASS no-email-or-phone-pattern

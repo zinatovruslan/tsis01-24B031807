@@ -1,4 +1,0 @@
-URL: https://ruslan6.freedev.app/
-Commit: v1.0
-Test credentials: not required
-Known limitations: single-page site without photos; no contact form (contact via course Teams channel); translations reviewed by author (English level B1)
