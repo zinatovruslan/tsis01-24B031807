@@ -1,0 +1,11 @@
+favicon requests: []
+skip link focused: skip outline: solid 2px
+after anchor click + Tab, focused element: BODY 
+page errors if i18n.js missing: ["Cannot read properties of undefined (reading 'en')"]
+light muted #5a6478 on card #fff: 5.95
+light muted on bg #f4f6fb: 5.5
+dark muted #9aa3b5 on card #151a24: 6.87
+dark muted on bg #0c0f16: 7.56
+light accent #3b5bdb on #fff: 5.67
+dark accent #7c9cff on #151a24: 6.69
+dark active button #0c0f16 on #7c9cff: 7.35

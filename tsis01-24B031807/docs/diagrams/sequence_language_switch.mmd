@@ -1,0 +1,14 @@
+sequenceDiagram
+  actor Visitor
+  participant Page as index.html
+  participant App as app.js
+  participant Text as i18n.js
+  participant Store as localStorage
+  Visitor->>Page: click RU button
+  Page->>App: click event data-lang=ru
+  App->>Text: read dictionary for ru
+  App->>Page: update html lang, title, meta, all data-i18n texts
+  App->>Store: save lang=ru (ignore errors)
+  Visitor->>Page: reload
+  App->>Store: read lang
+  App->>Page: apply ru

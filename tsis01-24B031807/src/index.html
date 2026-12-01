@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruslan Zinatov — personal website</title>
+  <meta name="description" content="Ruslan Zinatov — Information Systems student at KBTU. Personal portfolio.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
+  <header>
+    <div class="bar">
+      <nav aria-label="Main navigation"><ul>
+        <li><a href="#intro" data-i18n="nav.intro">Intro</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+        <li><a href="#activities" data-i18n="nav.activities">Interests</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+      </ul></nav>
+      <div class="lang" role="group" aria-label="Choose language">
+        <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+        <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="intro" data-section="intro" aria-labelledby="h-intro">
+      <h1 id="h-intro" data-i18n="intro.h">Hi, I'm Ruslan Zinatov</h1>
+      <p class="role" data-i18n="intro.role">Information Systems student</p>
+      <p data-i18n="intro.p">I am a 3rd-year student at the Kazakh-British Technical University (KBTU). On this site I briefly describe my studies, subjects, interests and future plans.</p>
+    </section>
+    <section id="education" data-section="education" aria-labelledby="h-education">
+      <h2 id="h-education" data-i18n="edu.h">Education</h2>
+      <ul>
+        <li data-i18n="edu.uni">KBTU — major in Information Systems, 3rd year.</li>
+        <li data-i18n="edu.school">Previous school: 125 High School in Taldykorgan (a private school).</li>
+      </ul>
+    </section>
+    <section id="subjects" data-section="subjects" aria-labelledby="h-subjects">
+      <h2 id="h-subjects" data-i18n="sub.h">Completed subjects</h2>
+      <p data-i18n="sub.intro">Subjects I completed during my first two years at university:</p>
+      <ul>
+        <li data-i18n="sub.calc">Calculus — functions, limits, derivatives and integrals.</li>
+        <li data-i18n="sub.web">Web Development — basics of building web pages with HTML, CSS and JavaScript.</li>
+        <li data-i18n="sub.oop">OOP (object-oriented programming) — classes, objects, inheritance.</li>
+        <li data-i18n="sub.ads">ADS (algorithms and data structures) — lists, trees, searching and sorting.</li>
+      </ul>
+    </section>
+    <section id="activities" data-section="activities" aria-labelledby="h-activities">
+      <h2 id="h-activities" data-i18n="act.h">Interests and achievements</h2>
+      <p data-i18n="act.hobby">Hobbies:</p>
+      <ul>
+        <li data-i18n="act.sport">Working out (training).</li>
+        <li data-i18n="act.games">Video games.</li>
+        <li data-i18n="act.photo">Photography: I shoot all sorts of things, especially sunsets and the "perfect frame".</li>
+      </ul>
+      <p data-i18n="act.ach">Achievements: no formal achievements yet; my main goal right now is my studies.</p>
+      <p data-i18n="act.extra">Extracurricular activities: none so far, I focus only on studying.</p>
+    </section>
+    <section id="projects" data-section="projects" aria-labelledby="h-projects">
+      <h2 id="h-projects" data-i18n="proj.h">Projects</h2>
+      <ul>
+        <li data-i18n="proj.gyb">GYB Booking System (in progress): a booking system. I am responsible for security: two-factor authentication (2FA) and email account verification links.</li>
+        <li data-i18n="proj.cur">Currency Management (course project): a university assignment on working with currencies; done for coursework, with no public release or open access.</li>
+      </ul>
+    </section>
+    <section id="plans" data-section="plans" aria-labelledby="h-plans">
+      <h2 id="h-plans" data-i18n="plans.h">Future plans</h2>
+      <ul>
+        <li data-i18n="plans.1">Graduate from KBTU successfully.</li>
+        <li data-i18n="plans.2">Start my career as a Junior specialist (software testing / QA).</li>
+        <li data-i18n="plans.3">Grow to Test Lead, applying the knowledge I gained at university.</li>
+      </ul>
+    </section>
+    <section id="contact" data-section="contact" aria-labelledby="h-contact">
+      <h2 id="h-contact" data-i18n="contact.h">Contact</h2>
+      <p data-i18n="contact.p">I do not publish a phone number or email. You can reach me through the course channel in Microsoft Teams.</p>
+    </section>
+    <section id="privacy" data-section="privacy" aria-labelledby="h-privacy">
+      <h2 id="h-privacy" data-i18n="priv.h">Privacy statement</h2>
+      <ul>
+        <li data-i18n="priv.1">Only truthful information that I am comfortable publishing.</li>
+        <li data-i18n="priv.2">No phone number or home address.</li>
+        <li data-i18n="priv.3">No grades, documents or private photos.</li>
+        <li data-i18n="priv.4">No cookies; only your chosen language is saved in your browser.</li>
+      </ul>
+    </section>
+  </main>
+  <footer><small data-i18n="foot">© 2026 Ruslan Zinatov</small></footer>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
