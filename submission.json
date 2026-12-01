@@ -1,0 +1,21 @@
+{
+  "student_id": "24B031807",
+  "full_name": "Zinatov Ruslan",
+  "group": "Tue, 16 - 19",
+  "site_url": "https://ruslan6.freedev.app/",
+  "repo_url": "https://github.com/zinatovruslan/tsis01-24B031807",
+  "release_tag": "v1.0",
+  "vibe_platform": "None (AI chat assistants: Claude and another AI assistant)",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Single-page site with no photos",
+    "No contact form; contact is via the course Microsoft Teams channel",
+    "Translations were reviewed by the author; English is a non-native language (B1)"
+  ]
+}
