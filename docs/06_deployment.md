@@ -3,7 +3,7 @@
 ## Hosting platforms (all must use HTTPS)
 - InfinityFree: free hosting and free subdomain (files uploaded to `htdocs/`)
 - GitHub: public repository https://github.com/zinatovruslan/tsis01-24B031807
-- AI assistants (no vibe-coding platform): Claude chat, plus another assistant in exchange 07
+- Claude (claude.ai chat): the first version was generated here; another AI assistant was used in exchange 07
 
 ## Public URL
 https://ruslan6.freedev.app/

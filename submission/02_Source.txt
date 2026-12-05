@@ -1,2 +1,2 @@
 Repository: https://github.com/zinatovruslan/tsis01-24B031807
-Vibe platform project: none (no vibe-coding platform used; AI chat assistants Claude and another assistant)
+Vibe platform project: none (no shareable link); first version generated with Claude (claude.ai chat)

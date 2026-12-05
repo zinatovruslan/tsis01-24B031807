@@ -1,7 +1,7 @@
 # Reflection (400-600 words)
 
 ## From first prompt to launch
-I started with the course slides and the submission guide, and asked an AI assistant (Claude, in a normal chat; I did not use a vibe-coding platform) to plan the work and generate a first version of the site from my real data: my KBTU major, my school, the subjects I completed, my hobbies and my plans. The first version already had the required structure: one page, eight sections, three languages, and language buttons that change the whole text and the html lang attribute.
+I started with the course slides and the submission guide, and asked an AI assistant (Claude, in a chat on claude.ai; I did not use a separate platform such as Bolt.new) to plan the work and generate a first version of the site from my real data: my KBTU major, my school, the subjects I completed, my hobbies and my plans. The first version already had the required structure: one page, eight sections, three languages, and language buttons that change the whole text and the html lang attribute.
 
 After that the site changed a lot. I replaced the general text in the Projects section with my two real projects, GYB Booking System, where I am responsible for security, and the Currency Management course project, and I removed wording about vibe-coding from the site. I rewrote my plans in a more professional way: graduate, start as a Junior in testing, and grow to Test Lead. I turned the privacy statement into a short list. I also changed the visual design myself by replacing the CSS file, and then the AI refactored the code, which made app.js and the CSS shorter without changing how the page looks.
 
